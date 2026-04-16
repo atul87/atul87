@@ -37,14 +37,7 @@ JavaScript-based civic utility solution developed during a hack sprint.
 A clean and engaging front-end web experience for a coffee brand.
 - Repository: [atul87/Coffee-Shop](https://github.com/atul87/Coffee-Shop)
 
-### 5) Mental Health Fitness
-A web project focused on wellness and fitness support experiences.
-- Repository: [atul87/mental_health-fitness](https://github.com/atul87/mental_health-fitness)
 
-## GitHub Snapshot
-
-![Profile Views](https://komarev.com/ghpvc/?username=atul87&label=Profile%20views&color=0e75b6&style=flat)
-![Followers](https://img.shields.io/github/followers/atul87?label=Followers&style=social)
 
 ## Contact
 
